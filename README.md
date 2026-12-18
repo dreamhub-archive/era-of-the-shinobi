@@ -27,4 +27,6 @@ https://archive.atomixentertainment.org/era-of-the-shinobi
 > conversations rather than source code, so they are not published here.
 > Everything the game is built from is.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
